@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html","k":"18"},{"l":"com.alke.wallet"},{"l":"com.alke.wallet.tests"}];updateSearchResults();
